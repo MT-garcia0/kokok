@@ -1,0 +1,157 @@
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Corpo da página */
+  body {
+    font-family: 'Raleway', sans-serif;
+    background-color: #E0E0E0; /* fundo escuro */
+    color: black; /* texto claro */
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  /* Container principal para limitar largura e centralizar */
+  main {
+    max-width: 900px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 10px;
+  }
+  
+  /* Header estilizado */
+  header {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 20px;
+    text-align: center;
+  }
+  
+  header h1 {
+    font-weight: 700;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+  }
+  
+  /* Navegação */
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  nav ul li {
+    font-weight: 500;
+  }
+  
+  nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+  }
+  
+  nav ul li a:hover,
+  nav ul li a:focus {
+    color: black; /* cor destaque */
+    outline: none;
+  }
+  
+  /* Ícones do FontAwesome */
+  nav ul li i {
+    margin-left: 8px;
+    color: peru;
+  }
+  
+  /* Seções */
+  section {
+    margin-bottom: 40px;
+  }
+  
+  section h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid peru;
+    padding-bottom: 6px;
+  }
+  
+  /* Artigos */
+  article h3 {
+    font-size: 1.3rem;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    color: peru;
+  }
+  
+  article p {
+    margin-bottom: 12px;
+    font-size: 1rem;
+  }
+  
+  /* Aside (barra lateral de curiosidades) */
+  aside {
+    background-color: rgba(211, 208, 208, 0.774);
+    padding: 15px 20px;
+    border-radius: 8px;
+    max-width: 900px;
+    margin: 0 auto 40px;
+  }
+  
+  aside h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid peru;
+    padding-bottom: 6px;
+    text-align: center;
+  }
+  
+  aside h3 {
+    font-size: 1.1rem;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    color: peru;
+  }
+  
+  aside p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+  
+  /* Links focáveis com contorno acessível */
+  a:focus {
+    outline: 2px  peru;
+    outline-offset: 4px;
+  }
+  
+  /* Responsividade */
+  @media (max-width: 600px) {
+    nav ul {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    header h1 {
+      font-size: 2rem;
+    }
+  
+    section h2,
+    aside h2 {
+      font-size: 1.5rem;
+    }
+  
+    article h3,
+    aside h3 {
+      font-size: 1rem;
+    }
+  }
+  
